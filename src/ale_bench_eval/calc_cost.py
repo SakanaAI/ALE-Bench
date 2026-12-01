@@ -807,6 +807,11 @@ FALLBACK_DICT = {
         cache_read_mtok=Decimal(4) / Decimal(100),
         output_mtok=Decimal(115) / Decimal(100),
     ),
+    "step-5": ModelPrice(
+        input_mtok=Decimal(1),
+        cache_read_mtok=Decimal(1) / Decimal(10),
+        output_mtok=Decimal(27) / Decimal(10),
+    ),
     "hy4": ModelPrice(
         input_mtok=Decimal(834) / Decimal(1000),
         cache_read_mtok=Decimal(42) / Decimal(1000),

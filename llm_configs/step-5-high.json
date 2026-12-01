@@ -1,0 +1,22 @@
+{
+    "model_name": "stepfun/step-5",
+    "provider": "openrouter",
+    "settings": {
+        "max_tokens": 64000,
+        "extra_body": {
+            "provider": {
+                "allow_fallbacks": false,
+                "data_collection": "deny",
+                "order": ["stepfun/fp8"],
+                "require_parameters": true
+            },
+            "reasoning": {
+                "effort": "high",
+                "enabled": true
+            },
+            "usage": {
+                "include": true
+            }
+        }
+    }
+}
