@@ -1,0 +1,22 @@
+{
+    "model_name": "amazon/ergo-1.0",
+    "provider": "openrouter",
+    "settings": {
+        "max_tokens": 131072,
+        "extra_body": {
+            "provider": {
+                "allow_fallbacks": false,
+                "data_collection": "deny",
+                "order": ["amazon-bedrock/global"],
+                "require_parameters": true
+            },
+            "reasoning": {
+                "effort": "max",
+                "enabled": true
+            },
+            "usage": {
+                "include": true
+            }
+        }
+    }
+}

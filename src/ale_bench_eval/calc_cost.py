@@ -365,6 +365,12 @@ FALLBACK_DICT = {
         cache_read_mtok=TieredPrices(base=Decimal(5) / Decimal(10), tiers=[Tier(start=200000, price=Decimal(1))]),
         output_mtok=TieredPrices(base=Decimal(6), tiers=[Tier(start=200000, price=Decimal(12))]),
     ),
+    "ergo-1.0": ModelPrice(
+        input_mtok=Decimal(1),
+        cache_read_mtok=Decimal(3) / Decimal(100),
+        cache_write_mtok=Decimal(125) / Decimal(100),
+        output_mtok=Decimal(3),
+    ),
     "nova-premier-v1": ModelPrice(
         input_mtok=Decimal(25) / Decimal(10),
         cache_read_mtok=Decimal(625) / Decimal(1000),
