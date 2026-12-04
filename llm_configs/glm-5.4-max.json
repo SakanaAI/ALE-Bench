@@ -1,0 +1,24 @@
+{
+    "model_name": "z-ai/glm-5.4",
+    "provider": "openrouter",
+    "settings": {
+        "max_tokens": 524288,
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "extra_body": {
+            "provider": {
+                "allow_fallbacks": false,
+                "data_collection": "deny",
+                "order": ["modal"],
+                "require_parameters": true
+            },
+            "reasoning": {
+                "effort": "max",
+                "enabled": true
+            },
+            "usage": {
+                "include": true
+            }
+        }
+    }
+}
