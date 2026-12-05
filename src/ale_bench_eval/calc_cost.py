@@ -797,6 +797,12 @@ FALLBACK_DICT = {
         cache_read_mtok=Decimal(75) / Decimal(1000),
         cache_write_mtok=Decimal(1875) / Decimal(1000),
     ),
+    "qwen4-35b-a3b": ModelPrice(
+        input_mtok=Decimal(6) / Decimal(100),
+        output_mtok=Decimal(36) / Decimal(100),
+        cache_read_mtok=Decimal(3) / Decimal(1000),
+        cache_write_mtok=Decimal(75) / Decimal(1000),
+    ),
     "qwen3.8-max-0902": ModelPrice(
         input_mtok=Decimal(2),
         output_mtok=Decimal(6),
