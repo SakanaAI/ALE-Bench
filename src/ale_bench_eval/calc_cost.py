@@ -665,6 +665,11 @@ FALLBACK_DICT = {
         output_mtok=Decimal(6) / Decimal(10),
         cache_read_mtok=Decimal(15) / Decimal(1000),
     ),
+    "minimax-m4": ModelPrice(
+        input_mtok=Decimal(8) / Decimal(10),
+        output_mtok=Decimal(31) / Decimal(10),
+        cache_read_mtok=Decimal(5) / Decimal(100),
+    ),
     "beam-1.0-501b-a23b": ModelPrice(
         input_mtok=Decimal(4) / Decimal(10),
         output_mtok=Decimal(12) / Decimal(10),
