@@ -5,6 +5,14 @@ from genai_prices.types import ModelPrice, Tier, TieredPrices
 from pydantic_ai.usage import RunUsage
 
 FALLBACK_DICT = {
+    "gpt-6.3-astra": ModelPrice(
+        input_mtok=TieredPrices(base=Decimal(8), tiers=[Tier(start=272000, price=Decimal(16))]),
+        cache_read_mtok=TieredPrices(
+            base=Decimal(4) / Decimal(10), tiers=[Tier(start=272000, price=Decimal(8) / Decimal(10))]
+        ),
+        cache_write_mtok=TieredPrices(base=Decimal(10), tiers=[Tier(start=272000, price=Decimal(20))]),
+        output_mtok=TieredPrices(base=Decimal(40), tiers=[Tier(start=272000, price=Decimal(60))]),
+    ),
     "gpt-6.2-astra": ModelPrice(
         input_mtok=TieredPrices(base=Decimal(8), tiers=[Tier(start=272000, price=Decimal(16))]),
         cache_read_mtok=TieredPrices(
