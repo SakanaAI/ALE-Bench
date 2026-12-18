@@ -567,6 +567,16 @@ FALLBACK_DICT = {
         cache_read_mtok=Decimal(14) / Decimal(100),
         output_mtok=Decimal(418) / Decimal(100),
     ),
+    "mistral-5-flash": ModelPrice(
+        input_mtok=Decimal(21) / Decimal(100),
+        cache_read_mtok=Decimal(25) / Decimal(1000),
+        output_mtok=Decimal(6) / Decimal(10),
+    ),
+    "mistral-5-nano": ModelPrice(
+        input_mtok=Decimal(105) / Decimal(1000),
+        cache_read_mtok=Decimal(125) / Decimal(10000),
+        output_mtok=Decimal(3) / Decimal(10),
+    ),
     "inkling": ModelPrice(
         input_mtok=Decimal(1),
         cache_read_mtok=Decimal(17) / Decimal(100),

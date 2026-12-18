@@ -1,0 +1,23 @@
+{
+    "model_name": "mistralai/mistral-5-nano",
+    "provider": "openrouter",
+    "settings": {
+        "max_tokens": 262144,
+        "top_p": 1.0,
+        "extra_body": {
+            "provider": {
+                "allow_fallbacks": false,
+                "data_collection": "deny",
+                "order": ["mistral"],
+                "require_parameters": true
+            },
+            "reasoning": {
+                "effort": "max",
+                "enabled": true
+            },
+            "usage": {
+                "include": true
+            }
+        }
+    }
+}
