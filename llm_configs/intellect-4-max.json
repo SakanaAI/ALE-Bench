@@ -1,0 +1,24 @@
+{
+    "model_name": "prime-intellect/intellect-4",
+    "provider": "openrouter",
+    "settings": {
+        "max_tokens": 131072,
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "extra_body": {
+            "provider": {
+                "allow_fallbacks": false,
+                "data_collection": "deny",
+                "order": ["primeintellect/mxfp8"],
+                "require_parameters": true
+            },
+            "reasoning": {
+                "effort": "max",
+                "enabled": true
+            },
+            "usage": {
+                "include": true
+            }
+        }
+    }
+}
