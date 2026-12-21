@@ -344,6 +344,18 @@ FALLBACK_DICT = {
             tiers=[Tier(start=100000, price=Decimal(25) / Decimal(10))],
         ),
     ),
+    "claude-opus-5-6": ModelPrice(
+        input_mtok=Decimal(4),
+        cache_write_mtok=Decimal(5),
+        cache_read_mtok=Decimal(2) / Decimal(10),
+        output_mtok=Decimal(20),
+    ),
+    "claude-sonnet-5-6": ModelPrice(
+        input_mtok=Decimal(2),
+        cache_write_mtok=Decimal(25) / Decimal(10),
+        cache_read_mtok=Decimal(1) / Decimal(10),
+        output_mtok=Decimal(10),
+    ),
     "grok-4.1-fast": ModelPrice(
         input_mtok=Decimal(2) / Decimal(10),
         cache_read_mtok=Decimal(5) / Decimal(100),
