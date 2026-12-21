@@ -1,0 +1,25 @@
+{
+    "model_name": "meta/muse-glimmer-1.5",
+    "provider": "openrouter",
+    "settings": {
+        "max_tokens": 262144,
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "extra_body": {
+            "top_k": 64,
+            "provider": {
+                "allow_fallbacks": false,
+                "data_collection": "deny",
+                "order": ["deepinfra/fp4"],
+                "require_parameters": true
+            },
+            "reasoning": {
+                "effort": "xhigh",
+                "enabled": true
+            },
+            "usage": {
+                "include": true
+            }
+        }
+    }
+}

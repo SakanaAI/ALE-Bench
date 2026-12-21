@@ -561,6 +561,11 @@ FALLBACK_DICT = {
         output_mtok=Decimal(15) / Decimal(10),
         cache_read_mtok=Decimal(4) / Decimal(100),
     ),
+    "muse-glimmer-1.5": ModelPrice(
+        input_mtok=Decimal(3) / Decimal(10),
+        output_mtok=Decimal(12) / Decimal(10),
+        cache_read_mtok=Decimal(4) / Decimal(100),
+    ),
     "llama-4-maverick": ModelPrice(input_mtok=Decimal(18) / Decimal(100), output_mtok=Decimal(6) / Decimal(10)),
     "codestral-2508": ModelPrice(input_mtok=Decimal(3) / Decimal(10), output_mtok=Decimal(9) / Decimal(10)),
     "mistral-medium-3.1": ModelPrice(input_mtok=Decimal(4) / Decimal(10), output_mtok=Decimal(2)),
