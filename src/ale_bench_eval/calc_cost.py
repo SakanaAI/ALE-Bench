@@ -664,6 +664,11 @@ FALLBACK_DICT = {
         output_mtok=Decimal(10),
         cache_read_mtok=Decimal(2) / Decimal(10),
     ),
+    "kimi-k3.2-flash": ModelPrice(
+        input_mtok=Decimal(3) / Decimal(10),
+        output_mtok=Decimal(12) / Decimal(10),
+        cache_read_mtok=Decimal(6) / Decimal(1000),
+    ),
     "laguna-s-2.1": ModelPrice(
         input_mtok=Decimal(1) / Decimal(10),
         cache_read_mtok=Decimal(1) / Decimal(100),
